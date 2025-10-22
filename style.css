@@ -1,0 +1,68 @@
+/* Estilo general de la página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Título principal */
+h1 {
+  background-color: rgba(255, 255, 0, 0.634);
+  color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* Etiquetas y entradas */
+label {
+  font-weight: bold;
+}
+
+input {
+  width: 80%;
+  padding: 5px;
+  margin: 10px 0;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+/* Botón */
+#botonBuscar {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+/* Imagen del Pokémon */
+#imagen {
+  width: 150px;
+  height: 150px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* Peso y otros textos */
+p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+/* Lista de ítems */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background-color: #eee;
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 5px;
+}
